@@ -1,6 +1,7 @@
 # Agent contract
 
 Before editing, read [GAME.md](GAME.md), [factory vision](docs/FACTORY_VISION.md),
+[shared software factory principles](docs/SOFTWARE_FACTORY_PRINCIPLES.md),
 [architecture](docs/ARCHITECTURE.md), [ownership](docs/OWNERSHIP.md),
 [testing](docs/TESTING.md), and [security](docs/SECURITY.md). Inspect Git status,
 the current branch, and recent history; preserve unrelated work. Resolve acceptance

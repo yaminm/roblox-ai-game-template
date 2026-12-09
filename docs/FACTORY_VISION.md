@@ -39,6 +39,10 @@ focused on priorities, judgment, and risky gates:
 
 This is a direction, not permission to pre-build every layer now.
 
+## Shared software factory principles
+
+Apply [SOFTWARE_FACTORY_PRINCIPLES.md](SOFTWARE_FACTORY_PRINCIPLES.md) across products, with game-specific rules below. [CROSS_PRODUCT_LEARNINGS.md](CROSS_PRODUCT_LEARNINGS.md) records initial evidence and proposed reusable controls. Product-specific and human gates remain binding.
+
 ## Operating principles
 
 ### 1. Human intervention is production data
