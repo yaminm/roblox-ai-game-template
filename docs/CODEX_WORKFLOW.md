@@ -53,11 +53,39 @@ run/checks and repair failures. A queued or running check is not a passed check.
 
 Given scope and acceptance criteria, Codex can implement, test, run Studio MCP,
 self-review, commit/push, update the task PR, and repair CI without repeated
-setup instructions. Ask only for missing product intent or actions outside the
-assignment. Both modes retain AGENTS.md's human approval gates for dependencies,
+setup instructions. Inside approved scope, default to deciding and continuing rather
+than pausing to offer an obvious next step. Ask only for missing product intent,
+conflicting requirements, or actions outside the assignment/human gates.
+
+When a reversible low-risk detail is missing, record the assumption and proceed.
+Escalate a consequential assumption with the concrete risk of being wrong. Durable
+handoffs should live in repository/GitHub state rather than relying on conversational
+memory. Both modes retain AGENTS.md's human approval gates for dependencies,
 secrets, destructive operations, publication, production data, and merging.
 
 If tools/authentication/Studio are unavailable, complete independent work and
 report the specific blocker and unverified behavior. Do not invent verification.
 PR descriptions report concrete behavior, commands/results, actual runtime
 observations, and limits rather than session transcripts.
+
+## Factory feedback loop
+
+A completed milestone produces two outputs:
+
+1. the game change and its acceptance evidence;
+2. a short factory-learning record.
+
+Classify material human interventions, blockers, assumptions, and corrections using
+[FACTORY_METRICS.md](FACTORY_METRICS.md). Identify whether any friction is a
+game-specific issue, environment/tool limitation, missing repository/skill instruction,
+or reusable factory defect.
+
+Do not automatically modify the harness from a game task. Record a factory-improvement
+candidate when the issue is repeated, expensive, or clearly cross-game. Prefer a
+separate factory PR so the game milestone can finish under stable rules. If no reusable
+change is justified, say so explicitly.
+
+When a worker/session must stop, leave a durable handoff with current goal, completed
+evidence, exact branch/head, blockers/gates, assumptions, and next safe action. The
+long-term factory may automate heartbeats/shifts, but GitHub/repository state is the
+coordination substrate until measured scale requires more machinery.

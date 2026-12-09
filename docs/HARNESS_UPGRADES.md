@@ -11,14 +11,19 @@ unmerged proposal as a release. Patch versions fix compatible defects; minor
 versions add compatible harness capabilities; major versions change contracts.
 Release/PR descriptions provide the changelog and migration notes.
 
-The v1.1.0 candidate adds the optional `skills/roblox-ai-game-plan/` and
+Published `v1.1.0` added the optional `skills/roblox-ai-game-plan/` and
 `skills/roblox-ai-game-create/` capabilities: conversational discovery, one approved
 GAME.md artifact, direct creation handoff, device/input contracts and representative
-runtime profiles, and explicit repository compatibility precedence. This compatible
-capability addition uses a minor version bump. It does
-not change tool pins or gameplay. Keep v1.0.0 immutable; v1.1.0 is tagged only after
-review and merge. Installing new skills alone never upgrades an existing game or
-changes its HARNESS_VERSION/provenance.
+runtime profiles, and explicit repository compatibility precedence. The release did
+not change tool pins or gameplay. Keep both `v1.0.0` and `v1.1.0` tags immutable.
+Installing new skills alone never upgrades an existing game or changes its
+HARNESS_VERSION/provenance.
+
+Factory operating-model documentation may evolve on `main` without implying that an
+existing game silently adopts it. Changes that alter generated agent contracts,
+verification, skills, or behavior require normal harness review/release discipline.
+Do not bump a release merely to make an architecture diagram true; version changes
+when consumers receive a reviewed capability or contract change.
 
 In a game repository:
 

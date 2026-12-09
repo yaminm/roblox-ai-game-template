@@ -1,0 +1,43 @@
+# Software Factory — shared operating principles
+Version: 0.1 | 2026-12-09 | Proposed for adoption
+
+These rules apply to consumer websites, games, internal tools and future products. The factory is the reusable learning and delivery system; each product must still deliver real value in its own right. Product-specific contracts and explicit human safety gates remain authoritative. Do not introduce a new platform solely to enforce this document.
+
+## 1. Product value and scope
+- Start with the user's job, desired outcome, and a concrete acceptance scenario. Ask what a capability adds over the simpler alternative before investing.
+- Finish one meaningful end-to-end journey before expanding breadth. Prioritize by user impact, risk, and evidence, not feature count or agent activity.
+- Separate implemented, tested, user-validated, and released. A prototype or technically passing feature is not automatically ready for public use.
+- Defer unproven capabilities in a backlog with a reason, owner or next decision, and measurable re-entry criteria. Hide/disable public entry points and direct routes when necessary; preserve code and tests. Do not advertise hidden capabilities. Do not confuse a feature flag with a security boundary.
+- For each recommendation or metric, distinguish known facts from estimates, assumptions, and missing data. Never fabricate certainty, savings, reviews, customer counts or agent activity.
+
+## 2. Design and experience
+- Design around the user's next action: put the main value/result first, optional settings later; place help and acquisition links at the point of friction.
+- Keep the whole journey coherent. A shared design system is more than colors: grid, alignment, hierarchy, spacing, typography, states, navigation and interaction behavior. Reuse approved components and tokens.
+- Every heading, card, illustration, icon, CTA and disclosure must earn its space. Remove repeated copy, nested frames, decorative dashboards, unexplained actions and artificial whitespace. Preserve authentic product identity and human-approved taste; do not mistake generic polish for usability.
+- Make mobile a first-class design constraint. Test narrow screens, touch targets, readable fields, currency/number wrapping, RTL where applicable, and navigation/scroll stability. No horizontal overflow alone does not prove a usable layout.
+- Include empty, loading, invalid, partial-data, recovery, and success states. Do not hide the controls needed to fix an error. Provide a clear alternative when the preferred workflow is unavailable.
+- Inspect actual rendered screens and real interactions before declaring visual quality. Test the highest-value complete journey on representative devices; label emulation separately from real-device evidence. Use an independent reviewer where available; never claim a separate agent ran if it did not.
+
+## 3. Quality, evidence and release
+- Define acceptance before implementation. Use risk-based unit, integration, end-to-end, security, accessibility, and runtime checks; add regressions for the failure class, not only its screenshot or symptom.
+- Synthetic fixtures establish deterministic behavior. Real representative data, production-like environments, and actual runtime/device tests establish compatibility. Never silently equate them.
+- Verify layout geometry and user-visible state, not just element presence. Keep screenshots with the tested commit and viewport. Human review of screenshots is distinct from screenshot generation.
+- Use one coherent commit/change set where practical. Inspect diffs, preserve unrelated work, run relevant checks, verify the exact commit and environment. A green CI, preview deployment, merge, and verified production release are four distinct states.
+- Do not weaken a failing test merely to obtain green CI. Diagnose whether the product, test, or environment is wrong; record justified changes to tolerances.
+- Keep privacy, source provenance, current external facts, permissions and explicit human release/budget/destructive-operation gates intact. Do not bypass quotas or safeguards. Report pending evidence and blockers plainly.
+- Use the lightest process appropriate to risk. Reversible safe changes within approved scope can proceed with documented assumptions; escalate consequential unknowns. No unnecessary confirmation loops, unrequested spending, or pretending to perform background work.
+
+## 4. Learning loop (mandatory at meaningful milestone close)
+1. Record the material human correction, escaped defect, friction, failed assumption, or blocker with evidence and impact.
+2. Fix the affected product first; identify the underlying failure class and distinguish product-specific from reusable learning.
+3. Pick the smallest durable response: regression check, acceptance checklist, agent instruction, runbook, reusable component, skill, or documented decision. After a second materially similar avoidable intervention, create a factory-improvement candidate or explain why a control is not worth it.
+4. Give the candidate an owner or next decision, a status, and verification criteria. Keep delivery and factory mutations separate unless a shared defect genuinely blocks delivery.
+5. Evaluate whether the new control works on subsequent tasks. Prefer measured reuse after a second consumer; retire controls that cost more than the problem. Do not build generic machinery prematurely.
+
+Minimal learning record: date; product/milestone; observation/evidence; impact; root cause or hypothesis; product fix; reusable control; validation; status/next decision. No personal data, secrets or raw customer documents.
+
+## 5. Measures of success
+Track user outcome (successful journey, comprehension, time to value, retention where relevant), escaped defects, actual acceptance evidence, rework, lead time, cost and avoidable human interventions. Distinguish human product judgment/risk approvals from preventable corrections. Count repeat interventions after a control is introduced. PRs, tokens, agents and lines of code are diagnostic signals, not goals.
+
+## 6. Adoption
+Read this document and existing repository instructions before meaningful work. Each repository should have a short local AGENTS.md contract linking to a reviewed version of these principles and defining its product-specific gates. Keep local essential rules available even when cross-repository access fails. Record proposed changes through review, pin the adopted revision and propagate deliberately; never silently overwrite local contracts. The factory's current game-template repository is the provisional home for this cross-product document; a neutral canonical repository can be introduced when justified.
