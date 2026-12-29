@@ -1,5 +1,5 @@
 # Software Factory — shared operating principles
-Version: 0.1 | 2026-12-09 | Proposed for adoption
+Version: 0.2 | 2026-12-29 | Proposed for adoption
 
 These rules apply to consumer websites, games, internal tools and future products. The factory is the reusable learning and delivery system; each product must still deliver real value in its own right. Product-specific contracts and explicit human safety gates remain authoritative. Do not introduce a new platform solely to enforce this document.
 
@@ -35,6 +35,21 @@ These rules apply to consumer websites, games, internal tools and future product
 5. Evaluate whether the new control works on subsequent tasks. Prefer measured reuse after a second consumer; retire controls that cost more than the problem. Do not build generic machinery prematurely.
 
 Minimal learning record: date; product/milestone; observation/evidence; impact; root cause or hypothesis; product fix; reusable control; validation; status/next decision. No personal data, secrets or raw customer documents.
+
+### Continuous Shift-Left Improvement
+
+A defect, failed validation, or avoidable human intervention is an opportunity to improve the production system, not just the product. Evaluation of prevention is mandatory for material failures; adding a new control is not automatically mandatory.
+
+- Identify the root cause or failure class and fix the affected product.
+- Identify the earliest reliable, practical point at which the failure could have been prevented or detected. Prefer designs and type-level constraints, static analysis/lint, and deterministic checks over prompt-only instructions where they provide equivalent protection. Use targeted tests, integration/runtime/device acceptance, and human judgment where earlier checks cannot establish the required behavior. Consider formal modeling for high-risk concurrency or state-machine invariants when justified.
+- Choose the smallest effective control, accounting for recurrence risk, impact, maintenance cost, false positives, and available evidence. If a new control is not justified, record why; do not add machinery merely to satisfy this principle.
+- For a new executable control, demonstrate that it catches the original defect (or a representative reproduction of its failure class) and passes after the fix. If this cannot be demonstrated, record the verification gap; do not claim prevention is proven.
+- Assign the control to the narrowest appropriate layer: product, domain-specific factory (e.g., Roblox Factory), or shared Software Factory. Promote reusable controls based on evidence or clearly high leverage, preserving the stable delivery workflow and existing human gates.
+- Replace redundant agent guidance with verified deterministic enforcement when equivalent coverage is established. Retain essential intent, exceptions, safety gates, and runtime acceptance that cannot be enforced by the earlier control.
+
+Record the prevention decision and verification in the learning record. Measure fewer repeat defects and avoidable human interventions at equal or better product quality, not the number of controls added.
+
+Source inspiration: Addy Osmani, Shift Left with AI agents (https://lnkd.in/p/eyuj2Eg4).
 
 ## 5. Measures of success
 Track user outcome (successful journey, comprehension, time to value, retention where relevant), escaped defects, actual acceptance evidence, rework, lead time, cost and avoidable human interventions. Distinguish human product judgment/risk approvals from preventable corrections. Count repeat interventions after a control is introduced. PRs, tokens, agents and lines of code are diagnostic signals, not goals.
