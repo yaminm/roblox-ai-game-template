@@ -56,6 +56,15 @@ Track user outcome (successful journey, comprehension, time to value, retention 
 
 ## 6. Adoption
 
+### Resource intake
+
+Capture every user-shared factory resource in the [resource registry](RESOURCE_REGISTRY.md)
+when received, even if the source is inaccessible. Record the access limitation,
+scope, status and next decision; deduplicate by source URL. Intake does not constitute
+adoption. Keep adopted rules and rationale in the reviewed contract, and link to them
+from the registry rather than duplicating them. Until this change is adopted across
+products, this repository remains the provisional home for shared intake.
+
 ### Principle provenance and decision rationale
 
 Every material new or revised factory principle must have a durable rationale alongside the rule. Record:
