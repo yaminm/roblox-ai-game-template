@@ -1,5 +1,5 @@
 # Software Factory — shared operating principles
-Version: 0.2 | 2026-12-29 | Proposed for adoption
+Version: 0.3 | 2026-12-30 | Proposed for adoption
 
 These rules apply to consumer websites, games, internal tools and future products. The factory is the reusable learning and delivery system; each product must still deliver real value in its own right. Product-specific contracts and explicit human safety gates remain authoritative. Do not introduce a new platform solely to enforce this document.
 
@@ -55,4 +55,16 @@ Source inspiration: Addy Osmani, Shift Left with AI agents (https://lnkd.in/p/ey
 Track user outcome (successful journey, comprehension, time to value, retention where relevant), escaped defects, actual acceptance evidence, rework, lead time, cost and avoidable human interventions. Distinguish human product judgment/risk approvals from preventable corrections. Count repeat interventions after a control is introduced. PRs, tokens, agents and lines of code are diagnostic signals, not goals.
 
 ## 6. Adoption
+
+### Principle provenance and decision rationale
+
+Every material new or revised factory principle must have a durable rationale alongside the rule. Record:
+- the originating resource (author, title, date if known, and link), or the internal observation/incident that motivated it;
+- the problem, evidence and reasoning behind adoption;
+- what is adopted, adapted or deliberately rejected, and why;
+- the intended scope, limitations and success/validation criteria;
+- the decision status and review reference (e.g., PR or decision record).
+
+Distinguish external inspiration from our own decisions and observed results. Don't invent a source or imply that a proposed practice has been validated. Preserve useful references in the PR description so reviewers can understand the change, but keep the reviewed principle and rationale in the versioned repository as the durable source of truth. Use a concise decision record only when the rationale needs more space; avoid maintaining duplicate catalogs.
+
 Read this document and existing repository instructions before meaningful work. Each repository should have a short local AGENTS.md contract linking to a reviewed version of these principles and defining its product-specific gates. Keep local essential rules available even when cross-repository access fails. Record proposed changes through review, pin the adopted revision and propagate deliberately; never silently overwrite local contracts. The factory's current game-template repository is the provisional home for this cross-product document; a neutral canonical repository can be introduced when justified.
