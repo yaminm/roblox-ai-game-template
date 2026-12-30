@@ -1,5 +1,7 @@
 # Agent contract
 
+[Software Factory](docs/software-factory/README.md) — shared principles, resources, domain guides and milestone evidence.
+
 Before editing, read [GAME.md](GAME.md), [factory vision](docs/FACTORY_VISION.md),
 [shared software factory principles](docs/SOFTWARE_FACTORY_PRINCIPLES.md),
 [architecture](docs/ARCHITECTURE.md), [ownership](docs/OWNERSHIP.md),

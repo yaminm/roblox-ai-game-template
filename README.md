@@ -1,5 +1,7 @@
 # Roblox AI Game Template v1.1.0
 
+[Software Factory](docs/software-factory/README.md) — shared principles, resources, domain guides and milestone evidence.
+
 A small Git + Rojo + Rokit harness for Roblox games, with Codex as a development
 agent. No runtime packages or gameplay framework are included.
 
