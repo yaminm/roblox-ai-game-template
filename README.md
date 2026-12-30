@@ -1,12 +1,20 @@
-# Roblox AI Game Template v1.1.0 candidate
+# Roblox AI Game Template v1.1.0
 
 A small Git + Rojo + Rokit harness for Roblox games, with Codex as a development
 agent. No runtime packages or gameplay framework are included.
 
-Harness v1.1.0 adds optional device-aware planning and creation skills with an exact
-approved GAME.md handoff and contract-driven runtime profiles. It is a review candidate;
-no v1.1.0 release tag exists yet.
-Published v1.0.0 remains unchanged and is still available for released-game creation.
+Published `v1.1.0` adds optional device-aware planning and creation skills with an
+exact approved GAME.md handoff, reviewed-release provenance, and contract-driven
+runtime/device acceptance. Published `v1.0.0` remains immutable and available for
+older consumers.
+
+This repository is also the current canonical home for the operating model of the
+broader **Autonomous Roblox Game Factory**. The template is the reusable game-development
+line, not the entire factory. Read:
+
+- [Factory vision](docs/FACTORY_VISION.md)
+- [Factory roadmap](docs/FACTORY_ROADMAP.md)
+- [Factory metrics](docs/FACTORY_METRICS.md)
 
 [Create a game](docs/NEW_GAME.md) → edit [GAME.md](GAME.md) → open `codex` →
 ask “Implement milestone 1 from GAME.md.” [AGENTS.md](AGENTS.md) supplies the
@@ -30,10 +38,11 @@ Start a fresh conversation from your games' parent directory with
 For later work, open the created game's repository and request its GAME.md milestone.
 Skills are optional; repository instructions and provenance take precedence over
 installed skill defaults. An approved GAME.md carries directly from planning to
-creation without restating decisions. The published `v1.0.0` release predates these
-skills. Once `v1.1.0` is reviewed and published, use it as the normal starting
-release for games created with these skills unless another compatible release is
-explicitly selected; never silently start from `template/main`.
+creation without restating decisions.
+
+For normal new-game creation use the latest compatible published reviewed release
+unless another compatible release is explicitly selected. Never silently start a
+real game from `template/main`.
 
 ## Repository verification
 
